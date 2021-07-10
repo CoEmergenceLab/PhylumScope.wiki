@@ -1,3 +1,5 @@
+
+
 # Main Board
 ![Main Board - 3D View](https://github.com/CoEmergenceLab/PhylumScope/blob/main/img/pcb_3d.PNG)
  - The joystick is used to control the X-axis and Y-axis movement whereas the two push buttons are used to control the Z-axis movement.
@@ -37,3 +39,34 @@ The BOM includes all the electronic components needed for the Main Board and the
 | 22 | J9                 | 1   | 6-pin Male Header Pin        | 2.54 spacing                        |
 | 23 |                    | 1   | Power Supply                 | 12VDC, 1A, Male Barrel Jack         |
 | 24 |                    | 1   | Heatsink                     |                                     |
+
+## PCB
+![Main Board - PCB](https://github.com/CoEmergenceLab/PhylumScope/blob/main/img/layout.png)
+
+The Gerber and drill files required to manufacture the PCB can be found [here](https://github.com/CoEmergenceLab/PhylumScope/tree/main/PCB/PhylumScope/gerbers).
+
+# Breakout Boards
+![Breakout - 3D View](https://github.com/CoEmergenceLab/PhylumScope/blob/main/img/breakouts_pcb_3d.PNG)
+ - 2 Hall Effect Sensor Boards
+ - 1 External Controller (Optional)
+ 
+## Hall Effect Sensor Board
+The two hall effect sensor breakouts can be mounted to the top and bottom of the Z-axis mechanism. They are used to detect if the Z-axis platform has reached the maximum limits to prevent any damage to the mechanism.  
+
+## External Joystick Controller (Optional)
+
+ To increase the physical range of the user controls, a wired external controller can be attached to the main board. 
+ - There are two joysticks. One for the X and Y-axis and the other for Z-axis control.
+ - An LED is used to indicate if the Z-axis limits have been reached.
+ - **Do not connect the Joystick/Push Buttons to the Main Board, if you plan to use the External Controller.**
+![Breakouts - Schematic](https://github.com/CoEmergenceLab/PhylumScope/blob/main/img/breakouts_schematic.png)
+
+### Bill of Materials
+| # | Designator | Qty | Part                  | Description/Value |
+|---|------------|-----|-----------------------|-------------------|
+| 1 | U1, U2     | 2   | Adafruit Joystick     |                   |
+| 2 | D1         | 1   | LED 5mm               |                   |
+| 3 | J1         | 1   | 6-pin Male Header Pin | 2.54 spacing      |
+
+## PCB
+The Gerber and drill files required to manufacture the PCB can be found [here](https://github.com/CoEmergenceLab/PhylumScope/tree/main/PCB/Breakouts/gerbers).
